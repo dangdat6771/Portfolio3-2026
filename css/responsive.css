@@ -1,0 +1,101 @@
+/* desktop */
+@media (max-width: 1536px) {
+  .container {
+    max-width: 1440px;
+  }
+}
+@media (max-width: 1440px) {
+  .container {
+    max-width: 1028px;
+  }
+}
+
+/* tablet and small laptop */
+/* với những màn hình <= 1280px thì phần css sẽ được áp dụng */
+
+@media (max-width: 1280px) {
+  .container {
+    max-width: 1024px;
+  }
+  section {
+    margin: 80px 0;
+  }
+  /* header */
+  .header__container {
+    flex-direction: column;
+  }
+  .header__col--left {
+    flex-direction: column;
+    align-items: center;
+  }
+  .header__content--left {
+    align-items: center;
+    & p {
+      text-align: center;
+      max-width: 320px;
+    }
+  }
+  .header__col--right {
+    align-items: center;
+    text-align: center;
+  }
+  /* Skill */
+  .softSkills_badge {
+    position: static !important;
+    transform: none !important;
+  }
+  .softSkills__book_icons {
+    display: none;
+  }
+}
+/* small tablet - landscape mode */
+@media (max-width: 768px) {
+  .container {
+    max-width: 640px;
+  }
+  /* about me */
+  .aboutMe__section {
+    margin: 80px auto;
+
+    & img {
+      display: none;
+    }
+  }
+  /* Skills */
+  .skills__grid_container {
+    grid-template-columns: repeat(1, minmax(200px, 1fr));
+    grid-auto-rows: minmax(200px, auto);
+  }
+}
+/* phone */
+@media (max-width: 640px) {
+  :root {
+    font-size: 14px;
+    line-height: 16px;
+  }
+  .container {
+    max-width: 475px;
+    padding: 0 1rem;
+  }
+  .section__title {
+    font-size: 2rem;
+    line-height: 2.5rem;
+    text-align: center;
+  }
+  header {
+    margin-top: 20px;
+  }
+  .header__badge_container {
+    flex-direction: column;
+  }
+  /* about me */
+  .aboutMe__container {
+    padding: 1rem;
+    width: 90%;
+    border-radius: 2rem;
+  }
+  .aboutMe__content_container {
+    border-radius: 2rem;
+  }
+  /* Footer */
+}

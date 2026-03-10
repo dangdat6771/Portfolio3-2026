@@ -1,0 +1,60 @@
+@import "./theme.css";
+@import "./sections/about-me.css";
+@import "./sections/footer.css";
+@import "./sections/header.css";
+@import "./sections/projects.css";
+@import "./sections/skills.css";
+@import "./animation.css";
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: var(--p-font-size);
+  line-height: var(--p-line-height);
+  letter-spacing: var(--p-letter-spacing);
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #e5e5f7;
+  opacity: 1;
+  background-image: radial-gradient(
+    #444cf7 0.8500000000000001px,
+    #e5e5f7 0.8500000000000001px
+  );
+  background-size: 17px 17px;
+}
+a {
+  text-decoration: none;
+}
+section {
+  margin: 120px 0;
+}
+.container {
+  margin: 0 auto;
+  max-width: 1536px;
+  padding: 0 2rem;
+}
+.section__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.section__title {
+  font-size: var(--h1-font-size);
+  line-height: var(--h1-line-height);
+  font-weight: bold;
+  color: var(--p-950);
+  /* để viết hoa những chữ đầu dòng */
+  text-transform: capitalize;
+}
+.section__description {
+  text-align: center;
+  /* chiều rộng tối đa là 65 ký tự */
+  max-width: 65ch;
+  color: var(--n-500);
+}
